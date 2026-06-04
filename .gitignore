@@ -1,0 +1,22 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+# data/ # Generally we keep small CSVs in data science portfolios, but large ones should be ignored.
+# These CSVs are small, so I'll leave them.
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS
+.DS_Store
